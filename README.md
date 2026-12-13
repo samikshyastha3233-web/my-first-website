@@ -11,5 +11,5 @@ A basic personal website built with HTML, CSS, and JavaScript to practice Git an
 **Roll Number:** 49
 
 ## Live Site
-View the live website here: https://github.io
+View the live website here:  https://samikshyastha3233-web.github.io/my-first-website/
 
