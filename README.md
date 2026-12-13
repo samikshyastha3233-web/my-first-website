@@ -7,8 +7,8 @@ A basic personal website built with HTML, CSS, and JavaScript to practice Git an
 - `about.html` (About Page)
 - `contact.html` (Contact Page)
 
-**Name:** Your Full Name  
-**Roll Number:** Your Roll Number
+**Name:** Samikshya Shrestha  
+**Roll Number:** 49
 
 ## Live Site
 View the live website here: https://github.io
